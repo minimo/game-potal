@@ -493,5 +493,29 @@
     "year": 2026,
     "status": "playable",
     "thumb": "flight-simulator-opus.jpg"
+  },
+  {
+    "slug": "sciense-fiction-walker",
+    "title": "ScienceFictionWalker",
+    "tagline": "巨大な星間連絡船が停泊する湾岸都市を歩くウォークスルー",
+    "description": "巨大な星間連絡船が停泊する湾岸都市を、一人称で自由に歩き回るウォークスルーデモ。モデルもテクスチャも環境音もすべてコードで生成していて、外部アセットは一切使っていません。\nWASDまたは矢印キーで歩き、Shiftで走り、Spaceでジャンプ。マウスで見回し、ホイールで望遠。Fで空を飛べて、船の真上で降りれば甲板の上も歩けます。高架トラムにはEで乗り降り。1〜7で視点を移動、Hで操作表示の切り替え。\n時間帯はTで、ブルーアワー・薄暮・海霧・黄金時・落日の5つに変わります。Gのパネルからは、船を1隻ずつglTF(.glb)で保存できます。",
+    "url": "https://sf-walker.toybox-mini.com/",
+    "repo": "https://github.com/minimo/ScienseFictionWalker",
+    "genre": [
+      "toy",
+      "3d"
+    ],
+    "tech": [
+      "three.js",
+      "Nuxt 4"
+    ],
+    "controls": [
+      "keyboard",
+      "mouse"
+    ],
+    "mobile": false,
+    "year": 2026,
+    "status": "playable",
+    "thumb": "sciense-fiction-walker.jpg"
   }
 ]
