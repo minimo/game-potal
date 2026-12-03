@@ -75,6 +75,8 @@ const PLAY = {
     ['tap', 686, 750], ['wait', 300], ['tap', 686, 750], ['wait', 5000],
     ['zoom', 620, 300, 6], ['wait', 6000],
   ],
+  // 上空スタートは追従視点なので機体が写る
+  'flight-simulator-opus': [['text', '上空 1,100m から'], ['wait', 500], ['text', 'エンジン始動'], ['wait', 8000]],
 }
 
 async function tap(page, x, y) {

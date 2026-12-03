@@ -468,5 +468,30 @@
     "year": 2026,
     "status": "playable",
     "thumb": "the-last-battalion.jpg"
+  },
+  {
+    "slug": "flight-simulator-opus",
+    "title": "Flight Simulator Opus",
+    "tagline": "空力計算で飛ぶ小型単発機の本格フライトシミュレータ",
+    "description": "空力係数から組み立てた6自由度フライトモデルで、小型単発機「OPUS-1」を飛ばすフライトシミュレータ。どこまでも続く手続き生成の地形と、時刻や天候で表情を変える空の中を飛びます。3Dモデルもテクスチャも音声も、外部アセットは一切使っていません。\n矢印キーで操縦桿(既定は実機と同じ↑で機首下げ)、Q・Eでラダー、Shift・Ctrlでスロットル、Gで脚、F・Vでフラップ、Spaceでブレーキ。滑走路からの離陸はBでパーキングブレーキを解除し、スロットル全開、55ktで機首を起こします。Cで視点切替、Hで操作一覧。ゲームパッドにも対応しています。\n開始位置は滑走路・上空・最終進入の3つ、天候は快晴・晴れ時々曇り・強風・夕暮れの4つ。着陸は接地時の降下率で判定され、勢いよく落ちると機体が壊れます。動作が重いときは開始画面で描画品質を下げてください。",
+    "url": "https://flight-simulator.toybox-mini.com/",
+    "repo": "https://github.com/minimo/flight-simulator-opus",
+    "genre": [
+      "simulation",
+      "3d"
+    ],
+    "tech": [
+      "three.js",
+      "Nuxt 4"
+    ],
+    "controls": [
+      "keyboard",
+      "mouse",
+      "gamepad"
+    ],
+    "mobile": false,
+    "year": 2026,
+    "status": "playable",
+    "thumb": "flight-simulator-opus.jpg"
   }
 ]
