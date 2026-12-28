@@ -79,6 +79,16 @@ const PLAY = {
   'flight-simulator-opus': [['text', '上空 1,100m から'], ['wait', 500], ['text', 'エンジン始動'], ['wait', 8000]],
   // 操作説明は H で隠す
   'sciense-fiction-walker': [['wait', 12000], ['text', '桟橋から歩き始める'], ['wait', 3000], ['key', 'h'], ['wait', 4000]],
+  // Enter で出撃 → 前進しながらミサイルとライフル
+  'iron-warrior': [['key', 'Enter'], ['wait', 5000], ['hold', 'w', 1500], ['key', 'q'], ['hold', 'j', 1500]],
+  // Enter で出撃 → 右へ走りながら撃つ
+  'iron-front': [['key', 'Enter'], ['wait', 3000], ['hold', 'd', 1500], ['key', 'j'], ['key', 'j'], ['key', 'j'], ['wait', 300]],
+  // 初回は約86MBを読み込むので長めに待つ。抜刀して構えた姿を撮る
+  'chronicles-of-the-black-blade': [['wait', 30000], ['text', '旅を始める'], ['wait', 8000], ['text', '旅に出る'], ['wait', 12000], ['key', 'x'], ['wait', 2000]],
+  // 案内を閉じて銀河全体の星図を撮る（自動視点だと何もない宇宙を映すことがある）
+  'imperium-beyond-the-stars': [['text', 'すぐに始める'], ['wait', 1000], ['text', '銀河全体'], ['wait', 4000]],
+  // 自動プレイで探索している画面をそのまま撮る
+  'torchlight-depths': [['wait', 6000]],
 }
 
 async function tap(page, x, y) {

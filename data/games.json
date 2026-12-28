@@ -517,5 +517,137 @@
     "year": 2026,
     "status": "playable",
     "thumb": "sciense-fiction-walker.jpg"
+  },
+  {
+    "slug": "iron-warrior",
+    "title": "IronWarrior",
+    "tagline": "工業都市を飛び回って撃ち合う、1対1のロボットバトル",
+    "description": "細身の二脚ロボットに乗って敵AIと1対1で戦う、3Dロボットバトルゲーム。機体はBlenderで作ったオリジナルモデルです。\nWASDで移動、マウスで視点、左クリックでライフル、Qで誘導ミサイル、Shiftでブースト、Space長押しで上昇。Tabでロックオンを切り替えると、敵機を中心に回り込みながら照準が自動で追従します。PS4コントローラーなどのゲームパッドにも対応しています。\nステージは、ビルが林立する都市中心区画と廃棄工業区画の2つ。ビルは弾もカメラも遮る遮蔽物になり、敵AIは道路側へ回り込んできます。互いの耐久力は10,000。ブーストと上昇はエネルギーを消費するので、使いどころを見極めて戦います。敵の強さは標準と高難度から選べます。",
+    "url": "https://ironwarrior.toybox-mini.com/",
+    "repo": "https://github.com/minimo/IronWarrior",
+    "genre": [
+      "action",
+      "shooting",
+      "3d"
+    ],
+    "tech": [
+      "three.js",
+      "Nuxt 4"
+    ],
+    "controls": [
+      "keyboard",
+      "mouse",
+      "gamepad"
+    ],
+    "mobile": false,
+    "year": 2026,
+    "status": "playable",
+    "thumb": "iron-warrior.jpg"
+  },
+  {
+    "slug": "iron-front",
+    "title": "IRON FRONT",
+    "tagline": "走って撃って弾幕を突破する、横スクロールの2Dガンアクション",
+    "description": "横スクロールで走り、撃ち、敵の弾幕を突破していく2Dガンアクション。キャラクターも背景もステージもすべてオリジナルです。\nA・Dまたは矢印キーで移動、Cでジャンプ、JまたはZで射撃、KまたはXで手榴弾。Wや↑を押しながら撃つと上を狙えます。↓を押すとしゃがみ、長押しで伏せ、伏せたまま匍匐前進もできます。タッチ操作とPS4コントローラーなどのゲームパッドにも対応しています。\n港湾基地、兵器工廠、雪嶺の通信要塞、中枢要塞の全4ステージ。それぞれの最後に大型ボスが待ち構え、最終ステージでは歴代のボスが中ボスとして立ちはだかります。重機関銃や体力・手榴弾の補給を拾いながら進みます。",
+    "url": "https://ironfront.toybox-mini.com/",
+    "repo": "https://github.com/minimo/IronFront",
+    "genre": [
+      "action",
+      "shooting"
+    ],
+    "tech": [
+      "Phaser 3",
+      "TypeScript",
+      "Vite"
+    ],
+    "controls": [
+      "keyboard",
+      "touch",
+      "gamepad"
+    ],
+    "mobile": true,
+    "year": 2026,
+    "status": "playable",
+    "thumb": "iron-front.jpg"
+  },
+  {
+    "slug": "chronicles-of-the-black-blade",
+    "title": "Chronicles of the Black Blade",
+    "tagline": "地続きの世界を歩いて戦う、三人称視点のダークファンタジー・アクションRPG",
+    "description": "「黒の剣の年代記 ― 宇宙の均衡」。約500m四方の地続きの世界を歩いて戦う、三人称視点のダークファンタジー・アクションRPGです。村や集落で依頼を受け、報酬や、遺物・戦利品を売った金貨で装備を整えて、また探索に出ます。最後の依頼を果たすと物語が結ばれ、その後も旅を続けられます。\nWASDで移動、マウスでカメラ、左クリックで3段の連続攻撃、Qで強攻撃、右クリックでガード、Shiftで回避。敵の攻撃が当たる直前にガードするとジャストガードで弾き返せます。Eで話す・調べる・拾う、Iで手帳、Mで地図。PS4・Xboxのコントローラーにも対応しています。\n旅の記録はブラウザに3つまで残せます。初回は約86MBの素材を読み込むので、少し時間がかかります。動作が重いときはポーズ画面(Esc)で画質を「軽量」にしてください。",
+    "url": "https://chronicles-of-the-black-blade.toybox-mini.com/",
+    "repo": "https://github.com/minimo/chronicles-of-the-black-blade",
+    "genre": [
+      "action",
+      "rpg",
+      "3d"
+    ],
+    "tech": [
+      "three.js",
+      "Nuxt 4",
+      "Pinia"
+    ],
+    "controls": [
+      "keyboard",
+      "mouse",
+      "gamepad"
+    ],
+    "mobile": false,
+    "year": 2026,
+    "status": "playable",
+    "thumb": "chronicles-of-the-black-blade.jpg"
+  },
+  {
+    "slug": "imperium-beyond-the-stars",
+    "title": "IMPERIUM: BEYOND THE STARS",
+    "tagline": "探査・建設・会戦で領土を広げる、半リアルタイムの3D銀河戦略シミュレーション",
+    "description": "星々に散らばる国のひとつを率いて、探査・建設・研究・外交・会戦で領土を広げる、半リアルタイムの3D銀河戦略シミュレーションです。\n開くと自動で進行し、クリックやキー入力でいつでも指揮を引き継げます。15秒操作しないと自動に戻ります。初めてなら、練習用の銀河で基本の操作を順に試せるチュートリアルから始めるのがおすすめです。\n会戦では、空母や戦艦が敵が近づくと艦載機を自動で発艦させます。会戦だけを遊べる会戦モードもあり、飛んでいる戦闘機に乗り込んで、コックピット視点で自分で操縦することもできます。セーブはブラウザの中に5か所まで残せます。",
+    "url": "https://imperium-beyond-the-stars.toybox-mini.com/",
+    "repo": "https://github.com/minimo/imperium-beyond-the-stars",
+    "genre": [
+      "strategy",
+      "simulation",
+      "3d"
+    ],
+    "tech": [
+      "three.js",
+      "esbuild"
+    ],
+    "controls": [
+      "mouse",
+      "keyboard",
+      "gamepad"
+    ],
+    "mobile": false,
+    "year": 2026,
+    "status": "playable",
+    "thumb": "imperium-beyond-the-stars.jpg"
+  },
+  {
+    "slug": "torchlight-depths",
+    "title": "TORCHLIGHT DEPTHS",
+    "tagline": "片手に松明、片手に剣。暗いダンジョンを果てしなく降りていく見下ろし型3Dアクション",
+    "description": "片手に松明、片手に剣。暗い石造りのダンジョンを、部屋から部屋へ、階段から階段へと果てしなく降りていく、見下ろし型の3Dアクションゲームです。\n開いた瞬間から主人公が自分で探索して戦い、降りていきます。キーを押せば、いつでもその場から操作を引き継げます。WASDで移動、Spaceで攻撃(連続で3段、長押しで溜め回転斬り)、Shiftで回避、Fで松明、E・Qでポーション、Rで魔法。タッチ操作とゲームパッドにも対応しています。\n敵を倒して金貨と鍵を集め、祠で体力・剣・松明を強化して次の階へ。3階ごとにボスが待ち構えます。同じ階に長居すると死神が現れます。ダンジョンの形は毎回変わります。モデルも効果音もすべてコードで生成しています。",
+    "url": "https://torchlight-depths.toybox-mini.com/",
+    "repo": "https://github.com/minimo/torchlight-depths",
+    "genre": [
+      "action",
+      "rpg",
+      "3d"
+    ],
+    "tech": [
+      "three.js",
+      "esbuild"
+    ],
+    "controls": [
+      "keyboard",
+      "mouse",
+      "touch",
+      "gamepad"
+    ],
+    "mobile": true,
+    "year": 2026,
+    "status": "playable",
+    "thumb": "torchlight-depths.jpg"
   }
 ]
